@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="مبادرة التعلم مدى الحياة - نسعى لتمكين الأفراد وتطوير المهارات من خلال مراكز متخصصة ودورات مجانية.">
+    <title>مبادرة التعلم مدى الحياة</title>
+
+    <!-- Google Fonts: Cairo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "مبادرة التعلم مدى الحياة",
+      "url": "https://example.com",
+      "logo": "https://placehold.co/150x50/0056b3/ffffff?text=Logo",
+      "sameAs": [
+        "https://www.facebook.com/example",
+        "https://www.twitter.com/example"
+      ]
+    }
+    </script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo-area">
+                <a href="#" class="logo">
+                    <span class="logo-text" data-i18n="logo">مبادرة "الاسكندرية مدينة التعلم المستدام للجميع مدى الحياة "</span>
+                </a>
+                <div class="nav-logos">
+                    <img src="assets/logo_alex.png" alt="Alexandria Logo" class="nav-logo-img">
+                    <img src="assets/logo_unesco.png" alt="UNESCO Logo" class="nav-logo-img">
+                </div>
+            </div>
+
+            <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="#vision" data-i18n="nav_vision">الرؤية</a></li>
+                    <li><a href="#about" data-i18n="nav_about">عن المبادرة</a></li>
+                    <li><a href="#centers" data-i18n="nav_centers">المراكز</a></li>
+                    <li><a href="#services" data-i18n="nav_services">الخدمات</a></li>
+                    <li><a href="#courses" data-i18n="nav_courses">الدورات</a></li>
+                    <li><a href="#partners" data-i18n="nav_partners">الشركاء</a></li>
+                </ul>
+
+                <div class="nav-controls">
+                    <button id="lang-toggle" class="btn-icon" aria-label="Switch Language">
+                        English
+                    </button>
+                    <button id="theme-toggle" class="btn-icon" aria-label="Toggle Dark Mode">
+                        <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="5"></circle>
+                            <line x1="12" y1="1" x2="12" y2="3"></line>
+                            <line x1="12" y1="21" x2="12" y2="23"></line>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                            <line x1="1" y1="12" x2="3" y2="12"></line>
+                            <line x1="21" y1="12" x2="23" y2="12"></line>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                        </svg>
+                        <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-slider">
+            <div class="hero-slide active" style="background-image: url('assets/hero_bg.png');"></div>
+            <div class="hero-slide" style="background-image: url('assets/center_tech.png');"></div>
+            <div class="hero-slide" style="background-image: url('assets/vision_image.png');"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content fade-in">
+            <h1 data-i18n="hero_title">شركاء نبني المستقبل بالمعرفة</h1>
+            <p data-i18n="hero_subtitle">تمكين، تعليم، وتطوير مستمر للجميع</p>
+            <div class="hero-buttons">
+                <a href="#courses" class="btn btn-primary" data-i18n="btn_join">انضم إلينا مجاناً</a>
+                <a href="#about" class="btn btn-outline" data-i18n="btn_learn_more">اعرف المزيد</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Vision & Mission -->
+    <section id="vision" class="section section-light">
+        <div class="container">
+            <div class="grid-2">
+                <div class="text-content fade-in">
+                    <h2 class="section-title" data-i18n="vision_title">رؤيتنا</h2>
+                    <p data-i18n="vision_text">أن تكون مدينة الإسكندرية المنارة الرائدة في توفير فرص التعلم مدى الحياة، وسد الفجوة بين
+                        التعليم الأكاديمي واحتياجات سوق العمل المتغيرة، لبناء مجتمع معرفي متطور.</p>
+                </div>
+                <div class="image-content fade-in">
+                    <img src="assets/vision_image.png" alt="Vision" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <div class="grid-3 text-center">
+                <div class="card glass-card fade-in">
+                    <div class="icon-box">🎯</div>
+                    <h3 data-i18n="mission_title">رسالتنا</h3>
+                    <p data-i18n="mission_text">إشراك جميع الجهات لتقديم محتوى تعليمي وموارد تدريبية عالية الجودة ومتاحة للجميع، لتمكين
+                        الأفراد من تحقيق أقصى إمكاناتهم.</p>
+                </div>
+                <div class="card glass-card fade-in">
+                    <div class="icon-box">🚀</div>
+                    <h3 data-i18n="objectives_title">أهدافنا</h3>
+                    <p data-i18n="objectives_text">تعزيز ثقافة التعلم المستمر، تطوير المهارات الرقمية والمهنية، ودعم
+                        الابتكار والإبداع.</p>
+                </div>
+                <div class="card glass-card fade-in">
+                    <div class="icon-box">💡</div>
+                    <h3 data-i18n="values_title">قيمنا</h3>
+                    <p data-i18n="values_text">التميز، الشمولية، الابتكار، والمسؤولية المجتمعية.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Centers -->
+    <section id="centers" class="section section-light">
+        <div class="container">
+            <h2 class="section-title text-center" data-i18n="centers_title">جميع المراكز التابعة</h2>
+            <div class="grid-auto fade-in">
+                <!-- Center 1 -->
+                <div class="center-card glass-card">
+                    <div class="center-img" style="background-image: url('assets/center_tech.png');"></div>
+                    <div class="center-info">
+                        <h3 data-i18n="center_tech">مركز التكنولوجيا والابتكار</h3>
+                        <p data-i18n="center_tech_desc">متخصص في الدورات البرمجية والتحول الرقمي والذكاء الاصطناعي.</p>
+                    </div>
+                </div>
+                <!-- Center 2 -->
+                <div class="center-card glass-card">
+                    <div class="center-img" style="background-image: url('assets/center_design.png');"></div>
+                    <div class="center-info">
+                        <h3 data-i18n="center_design">مركز التصميم والإبداع</h3>
+                        <p data-i18n="center_design_desc">ورش عمل في التصميم الجرافيكي، المونتاج، وتجربة المستخدم.</p>
+                    </div>
+                </div>
+                <!-- Center 3 -->
+                <div class="center-card glass-card">
+                    <div class="center-img" style="background-image: url('assets/center_lang.png');"></div>
+                    <div class="center-info">
+                        <h3 data-i18n="center_lang">معهد اللغات والترجمة</h3>
+                        <p data-i18n="center_lang_desc">تطوير المهارات اللغوية للغات الحية المطلوبة في سوق العمل.</p>
+                    </div>
+                </div>
+                <!-- Center 4 -->
+                <div class="center-card glass-card">
+                    <div class="center-img" style="background-image: url('assets/center_business.png');"></div>
+                    <div class="center-info">
+                        <h3 data-i18n="center_business">مركز ريادة الأعمال</h3>
+                        <p data-i18n="center_business_desc">برامج لدعم المشاريع الصغيرة وتطوير المهارات الإدارية.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section">
+        <div class="container">
+            <h2 class="section-title text-center" data-i18n="services_title">خدماتنا</h2>
+            <div class="services-grid fade-in">
+                <div class="service-item glass-card">
+                    <span class="service-number">01</span>
+                    <h3 data-i18n="service_1">استشارات تعليمية</h3>
+                    <p data-i18n="service_1_desc">يقدم شركاؤنا نصائح وتوجيهات للمسار التعليمي والمهني الأمثل.</p>
+                </div>
+                <div class="service-item glass-card">
+                    <span class="service-number">02</span>
+                    <h3 data-i18n="service_2">دورات تدريبية</h3>
+                    <p data-i18n="service_2_desc">يقدم شركاؤنا مجموعة واسعة من الدورات في مختلف المجالات.</p>
+                </div>
+                <div class="service-item glass-card">
+                    <span class="service-number">03</span>
+                    <h3 data-i18n="service_3">ورش عمل تفاعلية</h3>
+                    <p data-i18n="service_3_desc">يتيح شركاؤنا تطبيق عملي للمهارات المكتسبة مع خبراء متخصصين.</p>
+                </div>
+                <div class="service-item glass-card">
+                    <span class="service-number">04</span>
+                    <h3 data-i18n="service_4">شهادات معتمدة</h3>
+                    <p data-i18n="service_4_desc">شهادات توثق إنجازاتك وتدعم سيرتك الذاتية.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Free Courses -->
+    <section id="courses" class="section section-blue">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title text-white" data-i18n="courses_title">دورات مجانية</h2>
+                <p class="section-subtitle text-white-opacity" data-i18n="courses_subtitle">ابدأ رحلتك التعليمية الآن
+                    بدون تكلفة</p>
+            </div>
+
+            <div class="carousel fade-in">
+                <!-- Course 1 -->
+                <div class="course-card glass-card">
+                    <div class="course-badge">مجاني</div>
+                    <img src="assets/center_tech.png" alt="Coding">
+                    <div class="course-content">
+                        <h4 data-i18n="course_1">أساسيات البرمجة</h4>
+                        <p data-i18n="course_duration">4 أسابيع</p>
+                        <a href="#" class="btn-text" data-i18n="btn_enroll">سجل الآن &larr;</a>
+                    </div>
+                </div>
+                <!-- Course 2 -->
+                <div class="course-card glass-card">
+                    <div class="course-badge">مجاني</div>
+                    <img src="assets/center_business.png" alt="Marketing">
+                    <div class="course-content">
+                        <h4 data-i18n="course_2">التسويق الرقمي</h4>
+                        <p data-i18n="course_duration">6 أسابيع</p>
+                        <a href="#" class="btn-text" data-i18n="btn_enroll">سجل الآن &larr;</a>
+                    </div>
+                </div>
+                <!-- Course 3 -->
+                <div class="course-card glass-card">
+                    <div class="course-badge">مجاني</div>
+                    <img src="assets/vision_image.png" alt="Soft Skills">
+                    <div class="course-content">
+                        <h4 data-i18n="course_3">المهارات الشخصية</h4>
+                        <p data-i18n="course_duration">أسبوعين</p>
+                        <a href="#" class="btn-text" data-i18n="btn_enroll">سجل الآن &larr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners -->
+    <section id="partners" class="section">
+        <div class="container">
+            <h2 class="section-title text-center" data-i18n="partners_title">شركاؤنا</h2>
+            <div class="partners-grid fade-in">
+                <img src="https://placehold.co/150x80/eef2f6/94a3b8?text=Partner+1" alt="Partner 1">
+                <img src="https://placehold.co/150x80/eef2f6/94a3b8?text=Partner+2" alt="Partner 2">
+                <img src="https://placehold.co/150x80/eef2f6/94a3b8?text=Partner+3" alt="Partner 3">
+                <img src="https://placehold.co/150x80/eef2f6/94a3b8?text=Partner+4" alt="Partner 4">
+                <img src="https://placehold.co/150x80/eef2f6/94a3b8?text=Partner+5" alt="Partner 5">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 data-i18n="logo">مبادرة التعلم مدى الحياة</h3>
+                    <p data-i18n="footer_desc">منصة تعليمية تهدف إلى نشر المعرفة وتطوير المهارات للجميع.</p>
+                </div>
+                <div class="footer-col">
+                    <h4 data-i18n="nav_links">روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#vision" data-i18n="nav_vision">الرؤية</a></li>
+                        <li><a href="#courses" data-i18n="nav_courses">الدورات</a></li>
+                        <li><a href="#contact" data-i18n="nav_contact">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 data-i18n="contact_info">معلومات التواصل</h4>
+                    <p>info@example.com</p>
+                    <p>+965 1234 5678</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 <span data-i18n="logo">مبادرة التعلم مدى الحياة</span>. <span data-i18n="rights">جميع
+    </footer>
+
+    <!-- Modals -->
+    <div id="modal-overlay" class="modal-overlay"></div>
+
+    <!-- Registration Modal -->
+    <div id="modal-register" class="modal glass-card">
+        <button class="modal-close">&times;</button>
+        <h2 data-i18n="modal_join_title">انضم إلينا</h2>
+        <p data-i18n="modal_join_desc">املأ الاستمارة أدناه للانضمام إلى مجتمعنا.</p>
+        <form class="modal-form">
+            <input type="text" placeholder="الاسم الكامل" required>
+            <input type="email" placeholder="البريد الإلكتروني" required>
+            <input type="tel" placeholder="رقم الهاتف">
+            <button type="submit" class="btn btn-primary" data-i18n="btn_submit">إرسال</button>
+        </form>
+    </div>
+
+    <!-- Info Modal -->
+    <div id="modal-info" class="modal glass-card">
+        <button class="modal-close">&times;</button>
+        <h2 data-i18n="modal_info_title">عن المبادرة</h2>
+        <div class="modal-body">
+            <p data-i18n="modal_info_text">مبادرة التعلم مدى الحياة هي خطوة نحو مستقبل أفضل. نحن نوفر بيئة تعليمية شاملة
+                تجمع بين التكنولوجيا والابتكار لتطوير المهارات الشخصية والمهنية.</p>
+            <ul class="modal-list">
+                <li>📚 مكتبة رقمية ضخمة</li>
+                <li>🎓 شهادات معتمدة دولياً</li>
+                <li>🤝 مجتمع داعم من المتعلمين</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Course Modal (Dynamic) -->
+    <div id="modal-course" class="modal glass-card">
+        <button class="modal-close">&times;</button>
+        <h2 id="modal-course-title"></h2>
+        <p id="modal-course-duration" class="course-meta"></p>
+        <div id="modal-course-desc" class="modal-body"></div>
+        <form class="modal-form">
+            <input type="text" placeholder="الاسم الكامل" required>
+            <input type="email" placeholder="البريد الإلكتروني" required>
+            <button type="submit" class="btn btn-primary" data-i18n="btn_enroll_confirm">سجل الآن</button>
+        </form>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
